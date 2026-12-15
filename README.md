@@ -63,4 +63,4 @@ Viking, CTX, and HiRISE imagery, MOLA relief, and THEMIS night infrared (JPL Mar
 
 ## Usage & Rights
 
-**All Rights Reserved.** This repository is published for portfolio and reference purposes only. You may inspect it as a guide, but copying, redistributing, or submitting this code as your own work is not permitted without explicit permission.
+All Rights Reserved for the original codebase, design, and presentation materials in this repository. Published for portfolio and reference purposes only: you may inspect it as a guide, but copying, redistributing, or submitting this code as your own work is not permitted without explicit permission. Underlying NASA and USGS datasets remain public data subject to their respective agency attribution policies.
