@@ -21,7 +21,7 @@ Open `presentation/index.html` in a browser (double-click works, no server neede
 
 ## Other versions
 
-- `../index.html` (repository root): short 7-slide version in English.
+- `7-slides-en/index.html`: short 7-slide version in English.
 - `7-slides/index.html`: short 7-slide version in Spanish.
 - `artwork/`: single-image keynote slides and the cover image.
 

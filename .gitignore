@@ -1,5 +1,22 @@
+# Environment variables (keep example templates tracked)
 .env
+.env.*
+!.env.example
+!**/.env.example
+
+# Python
 .venv/
+venv/
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Node
+node_modules/
+
+# IDE & OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Project cache
 backend/cache/

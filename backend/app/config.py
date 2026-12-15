@@ -16,7 +16,7 @@ class Config:
     RATE_LIMIT_DEFAULT = os.getenv("RATE_LIMIT_DEFAULT", "120 per minute")
     RATE_LIMIT_TILES = os.getenv("RATE_LIMIT_TILES", "1200 per minute")
     RATE_LIMIT_ROUTE = os.getenv("RATE_LIMIT_ROUTE", "10 per minute")
-    # Mount Sharp (Aeolis Mons), Gale Crater, per PROBLEM_BACKGROUND.md.
+    # Mount Sharp (Aeolis Mons), Gale Crater, per docs/PROBLEM_BACKGROUND.md.
     ZONE_NAME = os.getenv("ZONE_NAME", "Gale Crater and Mount Sharp (Aeolis Mons)")
     ZONE_CENTER_LAT = float(os.getenv("ZONE_CENTER_LAT", "-5.4"))
     ZONE_CENTER_LON = float(os.getenv("ZONE_CENTER_LON", "137.8"))

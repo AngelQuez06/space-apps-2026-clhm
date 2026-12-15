@@ -27,4 +27,4 @@ Large rasters are not stored in the repository. The HiRISE DTM `DTEEC_001488_175
 - **Curiosity traverse: NASA MMGIS.** `https://mars.nasa.gov/mmgis-maps/MSL/Layers/json/MSL_waypoints.json` (1,389 points with sol, latitude, longitude, and elevation), used for the planner sites (`backend/scripts/build_network.py`).
 
 ## Original study quadrant
-5 km × 5 km centered on Mount Sharp (5.4° S, 137.8° E): latitude −5.44° to −5.36°, longitude 137.76° to 137.84°. The area of interest was later extended to the whole terrain block (longitude 137.20–138.40° E, latitude 6.20–4.60° S); see `PROBLEM_BACKGROUND.md`.
+5 km × 5 km centered on Mount Sharp (5.4° S, 137.8° E): latitude −5.44° to −5.36°, longitude 137.76° to 137.84°. The area of interest was later extended to the whole terrain block (longitude 137.20–138.40° E, latitude 6.20–4.60° S); see [`docs/PROBLEM_BACKGROUND.md`](../docs/PROBLEM_BACKGROUND.md).

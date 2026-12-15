@@ -10,6 +10,12 @@ CLHM is a live EVA route planner for Mount Sharp in Gale Crater, Mars, built on 
 - **Web app:** https://www.clhm.cooking
 - **API:** https://api.clhm.study (health check: `/api/health`)
 
+## How It Works
+- **Terrain-aware A\* routing:** Computes safe EVA paths across Gale Crater and Mount Sharp using a 200 m blended DEM and 10 m HiRISE DTMs, penalizing steep slopes and hazardous terrain.
+- **Crew & resource estimates:** Estimates route distance, traversal time, and oxygen consumption for a two-astronaut EVA crew.
+- **Radiation modeling:** Calculates expected route radiation dose using real Curiosity RAD surface dosimetry data.
+- **Solar storm emergency mode:** Simulates a solar particle event and dynamically routes the crew to the fastest accessible natural shelter.
+
 ## Repository
 | Path | Contents |
 | --- | --- |
@@ -17,11 +23,9 @@ CLHM is a live EVA route planner for Mount Sharp in Gale Crater, Mars, built on 
 | `backend/` | Flask API: map tiles, terrain layers, A* route search, Curiosity RAD radiation ([deploy guide](backend/DEPLOY.md)) |
 | `backend/scripts/` | Scripts that download and process the NASA/USGS data |
 | `backend/data/` | Processed terrain (200 m DEM, 22 HiRISE DTMs at 10 m), radiation baseline, and planner network |
-| [`DOCUMENTATION.md`](DOCUMENTATION.md) / [`DOCUMENTACION.md`](DOCUMENTACION.md) | Full technical documentation in English / Spanish: algorithms, data sources, API, limitations |
-| [`PROBLEM_BACKGROUND.md`](PROBLEM_BACKGROUND.md) | Challenge background and project scope |
+| [`docs/`](docs/DOCUMENTATION.md) | Full technical documentation ([English](docs/DOCUMENTATION.md) / [Español](docs/DOCUMENTACION.md)) and [challenge background](docs/PROBLEM_BACKGROUND.md) |
 | [`Resources/`](Resources/README.md) | Data research and sample NASA files |
-| `index.html` + `assets/` | 7-slide pitch presentation (English) |
-| [`presentation/`](presentation/README.md) | Full 17-slide pitch deck (Spanish), Spanish 7-slide version, speaker script, and artwork |
+| [`presentation/`](presentation/README.md) | Full 17-slide deck (ES), 7-slide decks ([EN](presentation/7-slides-en/index.html) / [ES](presentation/7-slides/index.html)), speaker script, and artwork |
 
 ## Open the presentation
 1. Clone the repository:
@@ -29,7 +33,7 @@ CLHM is a live EVA route planner for Mount Sharp in Gale Crater, Mars, built on 
    git clone https://github.com/AngelQuez06/space-apps-2026-clhm.git
    cd space-apps-2026-clhm
    ```
-2. Open `index.html` (short version, English) or `presentation/index.html` (full deck, Spanish) in Chrome, Edge, Safari, or Firefox. A local server also works: `python -m http.server 8000`, then open `http://localhost:8000`.
+2. Open `presentation/7-slides-en/index.html` (short version, English) or `presentation/index.html` (full deck, Spanish) in Chrome, Edge, Safari, or Firefox. A local server also works: `python -m http.server 8000`, then open `http://localhost:8000/presentation/7-slides-en/`.
 3. Controls: `→` / `←` (or click / swipe) to change slides, `F` for full screen.
 
 ## Run the app locally
@@ -49,10 +53,14 @@ python3 -m http.server 8000 --directory frontend
 Tests: `node --test frontend/tests/` and, from `backend/`, `.venv/bin/python -m unittest discover -s tests`.
 
 ## Data
-Viking, CTX, and HiRISE imagery, MOLA relief, and THEMIS night infrared (JPL Mars Trek); HRSC+MOLA blended DEM (USGS Astrogeology); 22 HiRISE DTMs (University of Arizona PDS); Curiosity RAD dosimetry (NASA SPDF); Curiosity traverse (NASA MMGIS). All are public and need no API keys. Details and citations are in [`DOCUMENTATION.md`](DOCUMENTATION.md#5-data-sources).
+Viking, CTX, and HiRISE imagery, MOLA relief, and THEMIS night infrared (JPL Mars Trek); HRSC+MOLA blended DEM (USGS Astrogeology); 22 HiRISE DTMs (University of Arizona PDS); Curiosity RAD dosimetry (NASA SPDF); Curiosity traverse (NASA MMGIS). All are public and need no API keys. Details and citations are in [`docs/DOCUMENTATION.md`](docs/DOCUMENTATION.md#5-data-sources).
 
 ## Team
 - **Imanol:** backend, NASA/USGS data processing, deployment, and pitch deck
 - **Angel (AngelQuez06):** route engine (A*) and presentation
 - **setzedich:** frontend
 - **Karina:** data research
+
+## Usage & Rights
+
+**All Rights Reserved.** This repository is published for portfolio and reference purposes only. You may inspect it as a guide, but copying, redistributing, or submitting this code as your own work is not permitted without explicit permission.
