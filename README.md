@@ -56,10 +56,10 @@ Tests: `node --test frontend/tests/` and, from `backend/`, `.venv/bin/python -m 
 Viking, CTX, and HiRISE imagery, MOLA relief, and THEMIS night infrared (JPL Mars Trek); HRSC+MOLA blended DEM (USGS Astrogeology); 22 HiRISE DTMs (University of Arizona PDS); Curiosity RAD dosimetry (NASA SPDF); Curiosity traverse (NASA MMGIS). All are public and need no API keys. Details and citations are in [`docs/DOCUMENTATION.md`](docs/DOCUMENTATION.md#5-data-sources).
 
 ## Team
-- **Imanol:** backend, NASA/USGS data processing, deployment, and pitch deck
-- **Angel (AngelQuez06):** route engine (A*) and presentation
-- **setzedich:** frontend
-- **Karina:** data research
+- **Imanol Elizondo:** backend, NASA/USGS data processing, deployment, and pitch deck
+- **Angel Quezada:** route engine (A*) and presentation
+- **Marlon Molina:** frontend
+- **Karina Ortiz:** data research
 
 ## Usage & Rights
 
